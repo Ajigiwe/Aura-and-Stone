@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Aura & Stone</title>
+    <meta name="description"
+        content="Browse Aura &amp; Stone’s curated gallery of luxury interior design projects, from penthouses to lakeside villas.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Gallery | Aura &amp; Stone">
+    <meta property="og:description"
+        content="Explore Aura &amp; Stone’s portfolio albums, including penthouses, villas, lofts, and historic manors.">
+    <meta property="og:image" content="assets/album1.jpg">
+    <meta property="og:url" content="https://auraandstone.example.com/gallery.html">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gallery | Aura &amp; Stone">
+    <meta name="twitter:description"
+        content="Curated interior design projects by Aura &amp; Stone, from elevated urban spaces to tranquil retreats.">
+    <meta name="twitter:image" content="assets/album1.jpg">
+</head>
+
+<body>
+
+    <!-- Loading Spinner -->
+    <div id="page-loader" class="page-loader" aria-hidden="true">
+        <div class="spinner"></div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">Aura & Stone</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="gallery.html" class="active" aria-current="page">Albums</a>
+                <a href="index.html#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+        <div class="container gallery-page">
+
+        <!-- State A: Album Overview -->
+        <div id="album-overview" aria-label="Project albums">
+            <h1 style="text-align: center; margin-bottom: 40px; font-size: 3rem;">Curated Collections</h1>
+            <div class="album-grid">
+                <button class="album-card" type="button" data-album="penthouse">
+                    <img src="assets/album1.jpg" alt="The Penthouse" loading="lazy">
+                    <div class="album-overlay">
+                        <h3 class="album-title">The Penthouse</h3>
+                        <span class="btn">View Project</span>
+                    </div>
+                </button>
+                <button class="album-card" type="button" data-album="lakeside">
+                    <img src="assets/album2.jpg" alt="Lakeside Villa" loading="lazy">
+                    <div class="album-overlay">
+                        <h3 class="album-title">Lakeside Villa</h3>
+                        <span class="btn">View Project</span>
+                    </div>
+                </button>
+                <button class="album-card" type="button" data-album="urban">
+                    <img src="assets/album3.jpg" alt="Urban Loft" loading="lazy">
+                    <div class="album-overlay">
+                        <h3 class="album-title">Urban Loft</h3>
+                        <span class="btn">View Project</span>
+                    </div>
+                </button>
+                <button class="album-card" type="button" data-album="manor">
+                    <img src="assets/album4.jpg" alt="Historic Manor" loading="lazy">
+                    <div class="album-overlay">
+                        <h3 class="album-title">Historic Manor</h3>
+                        <span class="btn">View Project</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+
+        <!-- State B: Photo Grid (Hidden by default) -->
+        <div id="photo-view" class="photo-view" aria-hidden="true">
+            <div class="photo-header">
+                <button id="back-btn" class="back-btn" type="button">&larr; Back to Albums</button>
+                <h2 id="current-album-title">Album Title</h2>
+            </div>
+            <div class="masonry-grid" id="masonry-grid">
+                <!-- Images will be injected here by JS -->
+            </div>
+        </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

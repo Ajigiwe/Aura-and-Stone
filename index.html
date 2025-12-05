@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura & Stone | Luxury Interior Design</title>
+    <meta name="description"
+        content="Aura &amp; Stone is a luxury interior design studio crafting refined, contemporary spaces that balance modern minimalism with timeless elegance.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aura &amp; Stone | Luxury Interior Design">
+    <meta property="og:description"
+        content="Explore Aura &amp; Stone’s curated portfolio of bespoke interiors where luxury meets considered design.">
+    <meta property="og:image" content="assets/hero.jpg">
+    <meta property="og:url" content="https://auraandstone.example.com/">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aura &amp; Stone | Luxury Interior Design">
+    <meta name="twitter:description"
+        content="A boutique interior design studio specializing in elevated, luxurious spaces tailored to you.">
+    <meta name="twitter:image" content="assets/hero.jpg">
+</head>
+
+<body>
+
+    <!-- Loading Spinner -->
+    <div id="page-loader" class="page-loader" aria-hidden="true">
+        <div class="spinner"></div>
+    </div>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">Aura & Stone</a>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <div class="nav-links">
+                <a href="index.html" class="active" aria-current="page">Home</a>
+                <a href="gallery.html">Albums</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+        <header class="hero" role="banner">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Elevating Spaces</h1>
+            <p>Where Luxury Meets Design</p>
+        </div>
+    </header>
+
+    <section class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text scroll-reveal">
+                    <h2>Our Philosophy</h2>
+                    <p>At Aura & Stone, we believe that every space tells a story. Our mission is to craft environments
+                        that are not only visually stunning but also deeply personal. We blend modern minimalism with
+                        timeless luxury to create sanctuaries of style.</p>
+                    <p>From the initial concept to the final touch, our team is dedicated to perfection. We source the
+                        finest materials and work with master artisans to bring your vision to life.</p>
+                    <a href="gallery.html" class="btn">View Our Work</a>
+                </div>
+                <div class="about-img scroll-reveal">
+                    <img src="assets/about.jpg" alt="Interior Design Showcase" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="showcase scroll-reveal">
+        <div class="container">
+            <h2 style="text-align: center; margin-bottom: 40px; color: var(--accent-color);">Featured Projects</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <a href="gallery.html"><img src="assets/album1.jpg" alt="Project 1" loading="lazy"></a>
+                    <div class="slide-caption">The Penthouse</div>
+                </div>
+                <div class="slide fade">
+                    <a href="gallery.html"><img src="assets/album2.jpg" alt="Project 2" loading="lazy"></a>
+                    <div class="slide-caption">Lakeside Villa</div>
+                </div>
+                <div class="slide fade">
+                    <a href="gallery.html"><img src="assets/album3.jpg" alt="Project 3" loading="lazy"></a>
+                    <div class="slide-caption">Urban Loft</div>
+                </div>
+                <button class="prev" type="button" onclick="plusSlides(-1)" aria-label="Previous project">&#10094;</button>
+                <button class="next" type="button" onclick="plusSlides(1)" aria-label="Next project">&#10095;</button>
+            </div>
+            <div style="text-align:center; margin-top: 20px;">
+                <span class="dot" role="button" tabindex="0" aria-label="Go to slide 1"
+                    onclick="currentSlide(1)" onkeydown="handleDotKey(event, 1)"></span>
+                <span class="dot" role="button" tabindex="0" aria-label="Go to slide 2"
+                    onclick="currentSlide(2)" onkeydown="handleDotKey(event, 2)"></span>
+                <span class="dot" role="button" tabindex="0" aria-label="Go to slide 3"
+                    onclick="currentSlide(3)" onkeydown="handleDotKey(event, 3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact scroll-reveal">
+        <div class="container">
+            <h2>Connect With Us</h2>
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link"><i
+                        class="fab fa-instagram" aria-hidden="true"></i>
+                    Instagram</a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link"><i
+                        class="fab fa-linkedin" aria-hidden="true"></i>
+                    LinkedIn</a>
+                <a href="https://pinterest.com" target="_blank" rel="noopener" class="social-link"><i
+                        class="fab fa-pinterest" aria-hidden="true"></i>
+                    Pinterest</a>
+               
+                <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="social-link"><i
+                        class="fab fa-whatsapp" aria-hidden="true"></i>
+                    WhatsApp</a>
+            </div>
+            <p style="margin-top: 40px; color: #888;">inquiries@auraandstone.com</p>
+        </div>
+    </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
